@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our November Gallery</title>
+<title>November Pre-wedding</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
@@ -49,7 +49,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .credit{margin-top:28px;font-size:13px;color:var(--soft)}
 </style>
 <main class="page">
-  <div class="top"><button class="back" id="back" aria-label="Back to collections">←</button><div><h1 id="ttl">Our November Gallery</h1><p class="sub" id="sub"></p></div></div>
+  <div class="top"><button class="back" id="back" aria-label="Back to collections">←</button><div><h1 id="ttl">November Pre-wedding</h1><p class="sub" id="sub"></p></div></div>
   <div class="covers" id="covers"></div>
   <div class="grid" id="grid"></div>
 </main>
@@ -88,7 +88,7 @@ const openAlbum=i=>{cur=ALBUMS[i];ttl.textContent=cur.name;sub.textContent=cur.d
   grid.querySelectorAll('img').forEach(im=>{const s=()=>im.classList.add('in');im.complete?s():im.addEventListener('load',s,{once:true})});
   covers.classList.add('off');grid.classList.add('on');back.classList.add('on');scrollTo(0,0);
   try{history.replaceState(null,'','#'+slug(cur))}catch(e){}};
-const home=()=>{cur=null;ttl.textContent='Our November Gallery';sub.textContent='';covers.classList.remove('off');grid.classList.remove('on');back.classList.remove('on');
+const home=()=>{cur=null;ttl.textContent='November Pre-wedding';sub.textContent='';covers.classList.remove('off');grid.classList.remove('on');back.classList.remove('on');
   try{history.replaceState(null,'',location.pathname)}catch(e){}};
 covers.addEventListener('click',e=>{const b=e.target.closest('.cover');if(b)openAlbum(+b.dataset.a)});
 back.onclick=home;
